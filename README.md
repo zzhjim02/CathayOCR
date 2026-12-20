@@ -23,7 +23,7 @@
 >
 > ⚪ **v1.2.4（旧版 · 稳定）** —— 上一稳定版，仍可下载，求稳可继续使用 👉 [⬇️ 下载 v1.2.4](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.2.4)
 >
-> 🧪 **衍生专版（测试版）**：[CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu) v0.3.0 —— 基于 HKUST manchu.ai 的 Manchu OCR Lite 引擎，专做满文历史文献（满文原文 + 穆麟德转写 + 双层 PDF，可选混排识别汉文/英文），**目前为测试版、仅供研究试用** 👉 [⬇️ 下载](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0)
+> 🧪 **衍生专版（测试版）**：[CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu) v0.3.0 —— 基于 HKUST manchu.ai 的 Manchu OCR Lite 引擎，专做满文历史文献（满文原文 + 穆麟德转写 + 双层 PDF，可选混排识别汉文/英文），**目前为测试版、仅供研究试用** 👉 [⬇️ GitHub Releases](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) · [📦 百度网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`）
 >
 > 👀 **不懂技术？** 想知道这版到底好在哪（界面、引擎选择、参数、多语言），看 [**🌟 这版好在哪？（大白话版）**](#-这版好在哪不懂技术也能看)
 >
@@ -64,7 +64,7 @@
 | [CathayDir](https://github.com/zzhjim02/CathayDir)（[📥 Releases](https://github.com/zzhjim02/CathayDir/releases/latest)） | 成批 PDF 摆在那儿，想先知道各自是**横排还是竖排**（分流做 OCR、挑引擎参数、建库前摸底）—— 每 10 页抽一页批量判，结果能存 CSV，也能直接分成「横排 / 竖排 / 未知」三个柜。判定算法借自 CathayPDG |
 | [CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**🧪 测试版 v0.3.0**） | 手头是**满文文献 / 满汉合璧档案**时用它：本系列的衍生专版，用 HKUST manchu.ai 的 Manchu OCR Lite 模型离线识别满文，出满文原文 + 穆麟德转写 + 可搜索双层 PDF；开「混合处理模式」还能识别与满文混排的汉文/英文（Vulkan · PP-OCRv6）。**测试版，仅供个人研究 / 教学试用** |
 
-> 🧪 **关于满文专版**：核心识别能力来自 **香港科技大学数字人文倡议（HKUST DHI）的 manchu.ai / Manchu OCR Lite**（Prof. Michael Yan Hon Chung、Donghyeok Choi 等）公开的 OCR 模型，本专版只是把它搬成离线桌面版并加了批量界面与 PDF 处理；模型功劳归原作者。详见 [仓库与致谢](https://github.com/zzhjim02/CathayOCR-ManChu) · [下载](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0)。
+> 🧪 **关于满文专版**：核心识别能力来自 **香港科技大学数字人文倡议（HKUST DHI）的 manchu.ai / Manchu OCR Lite**（Prof. Michael Yan Hon Chung、Donghyeok Choi 等）公开的 OCR 模型，本专版只是把它搬成离线桌面版并加了批量界面与 PDF 处理；模型功劳归原作者。详见 [仓库与致谢](https://github.com/zzhjim02/CathayOCR-ManChu) · [下载](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) · [📦 网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm)（提取码 `9kzm`）。
 
 ---
 
