@@ -357,6 +357,7 @@ graph TD
 ## 🏛️ 安装包下载
 
 > 安装包内含 **完整 Python 3.10 + 全部依赖 + CUDA DLL + OCR 模型**，解压即用，无需任何安装步骤。
+> 🧪 满文专版（测试版）在独立仓库，[点这里下载](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0)；本页只提供 Lite / Pro 安装包。
 
 ---
 
