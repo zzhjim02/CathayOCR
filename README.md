@@ -63,6 +63,9 @@
 
 | 工具 | 什么时候想到它 |
 |---|---|
+| [CathayRepair](https://github.com/zzhjim02/CathayRepair)（[📥 Releases](https://github.com/zzhjim02/CathayRepair/releases/latest)） | PDF 打不开、一翻就崩 → 先抢救修复，再跑 OCR 或建库 |
+| [CathayRestore](https://github.com/zzhjim02/CathayRestore)（[📥 Releases](https://github.com/zzhjim02/CathayRestore/releases/latest)） | 想把 OCR 文本重新写回 PDF，保留原图、加上可搜索文字层 |
+| [CathayExtract](https://github.com/zzhjim02/CathayExtract)（[📥 Releases](https://github.com/zzhjim02/CathayExtract/releases/latest)） | 已有双层 PDF，想整批抽出 TXT，无需重新 OCR |
 | [CathayDir](https://github.com/zzhjim02/CathayDir)（[📥 Releases](https://github.com/zzhjim02/CathayDir/releases/latest)） | 成批 PDF 摆在那儿，想先知道各自是**横排还是竖排**（分流做 OCR、挑引擎参数、建库前摸底）—— 每 10 页抽一页批量判，结果能存 CSV，也能直接分成「横排 / 竖排 / 未知」三个柜。判定算法借自 CathayPDG |
 | [CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**🧪 测试版 v0.3.0**） | 只需满文核心功能时选它：识别满文原文、穆麟德转写与可搜索双层 PDF。需要全面功能选 **Pro v1.4.1**；二者均支持 **V6 语言与满文混合识别**。**测试版，仅供个人研究 / 教学试用** |
 
