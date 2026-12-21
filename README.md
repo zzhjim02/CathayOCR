@@ -19,11 +19,13 @@
 
 </div>
 
-> 🟢 **稳定版 v1.3.5（最新）** —— 多引擎架构、多语言修正、引擎恢复与完整性改进，**已通过长期验证，推荐使用** 👉 [⬇️ 下载 v1.3.5](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.3.5)
+> 🟢 **Lite 轻量版 v1.3.5（最新发行版）** —— 保持稳定版不变，推荐日常使用 👉 [⬇️ 下载 Lite v1.3.5](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.3.5)
+>
+> 🔵 **Pro 专业版 v1.4.1** —— 取代 Pro v1.3.5，新增 VL1.8 与满文识别等专业功能；**这些更新不适用于 Lite，Lite 仍为 v1.3.5**。
 >
 > ⚪ **v1.2.4（旧版 · 稳定）** —— 上一稳定版，仍可下载，求稳可继续使用 👉 [⬇️ 下载 v1.2.4](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.2.4)
 >
-> 🧪 **满文 / 满汉合璧档案**请看 [CathayOCR 满文专版（测试版）](#manchu)（本页「备用小工具」一节有说明和下载）
+> 🧪 **满文 / 满汉合璧档案**：需要全面功能选 **Pro v1.4.1**；只需满文核心功能选 [满文专版（测试版）](#manchu)。二者均支持 **V6 语言与满文混合识别**。
 >
 > 👀 **不懂技术？** 想知道这版到底好在哪（界面、引擎选择、参数、多语言），看 [**🌟 这版好在哪？（大白话版）**](#-这版好在哪不懂技术也能看)
 >
@@ -38,7 +40,7 @@
 |:---:|---|---|---|
 | ⓪ | [CathayRepair](https://github.com/zzhjim02/CathayRepair) | PDF 打不开、一翻就崩 → 先把它抢救回来 | v1.0.0 |
 | ① | [CathayPDG](https://github.com/zzhjim02/CathayPDG) | 读秀 / 超星的 PDG 压缩包 → PDF | v0.2.0 |
-| **②** | **CathayOCR（你在这里）** | 扫描件做 OCR → 能搜索、能复制的 PDF | **v1.2.4 稳定 / v1.3.5 测试** |
+| **②** | **CathayOCR（你在这里）** | 扫描件做 OCR → 能搜索、能复制的 PDF | **Lite v1.3.5 · Pro v1.4.1** |
 | ③ | [CathayRestore](https://github.com/zzhjim02/CathayRestore) | 把 OCR 出来的 TXT 写回 PDF，做成双层 | v1.0.0 |
 | ④ | [CathayExtract](https://github.com/zzhjim02/CathayExtract) | 已经是双层 PDF → 直接把文字抽成 TXT | v1.2.3 |
 | ⑤ | [CathayShelf](https://github.com/zzhjim02/CathayShelf) | 批量建档归位、规范命名、繁简转换 | v0.5.8 |
@@ -62,7 +64,7 @@
 | 工具 | 什么时候想到它 |
 |---|---|
 | [CathayDir](https://github.com/zzhjim02/CathayDir)（[📥 Releases](https://github.com/zzhjim02/CathayDir/releases/latest)） | 成批 PDF 摆在那儿，想先知道各自是**横排还是竖排**（分流做 OCR、挑引擎参数、建库前摸底）—— 每 10 页抽一页批量判，结果能存 CSV，也能直接分成「横排 / 竖排 / 未知」三个柜。判定算法借自 CathayPDG |
-| [CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**🧪 测试版 v0.3.0**） | 手头是**满文文献 / 满汉合璧档案**时用它：本系列的衍生专版，用 HKUST manchu.ai 的 Manchu OCR Lite 模型离线识别满文，出满文原文 + 穆麟德转写 + 可搜索双层 PDF；开「混合处理模式」还能识别与满文混排的汉文/英文（Vulkan · PP-OCRv6）。**测试版，仅供个人研究 / 教学试用** |
+| [CathayOCR 满文专版](https://github.com/zzhjim02/CathayOCR-ManChu)（**🧪 测试版 v0.3.0**） | 只需满文核心功能时选它：识别满文原文、穆麟德转写与可搜索双层 PDF。需要全面功能选 **Pro v1.4.1**；二者均支持 **V6 语言与满文混合识别**。**测试版，仅供个人研究 / 教学试用** |
 
 <a id="manchu"></a>
 
@@ -106,10 +108,10 @@
 | 你的身份 | 下载这个 | 理由 |
 |:--------|:--------|:------|
 | 🟢 **普通用户 / 学者**——识别中文等常见语言 | **Lite 轻量版** | 630 MB，解压即用，多数语言的精度为最高 |
-| 🔵 **重度用户**——需阿拉伯文 / 天城文 / 多引擎对比 | **Pro 专业版** | 6 引擎全量 + CUDA GPU 加速 |
+| 🔵 **重度用户**——需阿拉伯文 / 天城文 / 多引擎对比 | **Pro 专业版** | 8 引擎全量 + CUDA GPU 加速 |
 | 🟣 **开发者**——想研究 / 修改代码 | **Pro 专业版** | 含完整 Python 源码，引擎最全，可直接修改 |
 | 🟡 **只想改改代码不想装环境** | 任何一个安装包 | .py 文件用记事本就能直接改，改完双击运行 |
-| 🧪 **满文 / 满汉合璧文献** | **[满文专版（测试版）](#manchu)** | 常规版不识别满文，见本页「备用小工具」一节 |
+| 🧪 **满文 / 满汉合璧文献** | **Pro v1.4.1** 或 **[满文专版（测试版）](#manchu)** | Pro 功能全面；专版保留满文核心功能。二者均支持 V6 语言与满文混合识别 |
 
 > 每个安装包本质上就是一个**完整的项目文件夹**——里面的 Python 脚本、C++ 可执行文件、配置文件都可以直接修改。修改完后重新运行 `启动.bat` 即可看到效果。
 
@@ -181,17 +183,17 @@ CathayOCR 帮你全自动做完。你只需要告诉它哪几个 PDF 文件要�
 
 👉 **[前往 CathayOCR-ManChu 独立仓库](https://github.com/zzhjim02/CathayOCR-ManChu)**：致谢、说明、[⬇️ 下载](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0) 与 [📦 网盘](https://pan.baidu.com/s/1XDGer1m68hu3I7qHtLeRHA?pwd=9kzm) 都在那边；目前为测试版，仅供个人研究 / 教学试用。
 
-### Pro 专业版（~5.7 GB .zip | 解压 ~9 GB）
+### Pro 专业版 v1.4.1（取代 Pro v1.3.5）
 
-六引擎全量。适合需要多语种（阿拉伯文、天城文等）或多引擎对比的用户。
+在 v1.3.5 基础上新增 VL1.8 大模型与满文专用引擎，适合需要多语种、多引擎、最高精度或满文混排识别的用户。**v1.4.1 的更新不属于 Lite，Lite 保持 v1.3.5。**
 
 | 项目 | 说明 |
 |:----|:------|
-| **引擎** | ncnn Vulkan + PP-OCRv6 ONNX CUDA + EasyOCR + ncnn CPU + PP-OCRv5 + PP-OCRv3 |
-| **模型** | v3~v6 全套模型 + EasyOCR 多语种模型 + V5 分语系 ONNX 模型（阿拉伯、天城文等） |
+| **引擎** | ncnn Vulkan + PP-OCRv6 ONNX CUDA + PPOCRVL1.8 + ManchuOCR + EasyOCR + ncnn CPU + PP-OCRv5 + PP-OCRv3 |
+| **模型** | v3~v6 全套模型 + VL1.8 + 满文模型 + EasyOCR 多语种模型 + V5 分语系 ONNX 模型（阿拉伯、天城文等） |
 | **CUDA 支持** | ✅ 便携版自带 CUDA/cuBLAS/cuDNN DLL（~2.4 GB），即插即用，无需安装 NVIDIA CUDA 工具包 |
-| **语言** | **82 种**（含韩文、西里尔、阿拉伯文、天城文、东南亚文字等；**不支持满文**） |
-| **适合** | 需要阿拉伯文、天城文识别，或想在不同引擎间对比效果的用户 |
+| **语言** | **82 种以上**（含韩文、西里尔、阿拉伯文、天城文、东南亚文字等；VL1.8 支持 109 种语言；另支持满文及 V6 语言混排） |
+| **适合** | 需要多语种、最高精度、满文识别或在不同引擎间对比效果的用户 |
 
 > 💡 <b>无头服务器（无固态GPU、无 Vulkan/CUDA 支持）</b>：此类问题一般只出现在无头服务器上，家用电脑不会有。
 > 大多数这类设备用 Lite 版的 ncnn CPU 引擎（V6）就能跑，前提是先按本页 FAQ 做好修改（关闭 Vulkan 模式等）。
@@ -199,7 +201,7 @@ CathayOCR 帮你全自动做完。你只需要告诉它哪几个 PDF 文件要�
 
 ### DEV 开发版 —— 已停更
 
-> ⚠️ **DEV 开发版已停止更新**，不再单独发布安装包。**原先使用 DEV 的用户，请改用 Pro 专业版** —— 它包含全部 6 个引擎与依赖，本身就是完整可用的 OCR 工具；且每个安装包都是一个**完整项目文件夹**，里面的 `.py` 脚本直接用记事本就能改，改完双击 `启动.bat` 即可生效。
+> ⚠️ **DEV 开发版已停止更新**，不再单独发布安装包。**原先使用 DEV 的用户，请改用 Pro 专业版** —— 它包含全部 8 个引擎与依赖，本身就是完整可用的 OCR 工具；且每个安装包都是一个**完整项目文件夹**，里面的 `.py` 脚本直接用记事本就能改，改完双击 `启动.bat` 即可生效。
 
 > 💡 C++ OCR 引擎源码（ncnn）、CMake 构建系统与开发工具脚本仍保留在**本仓库**中，需要自行编译的开发者可直接取用。
 
@@ -218,8 +220,8 @@ CathayOCR 帮你全自动做完。你只需要告诉它哪几个 PDF 文件要�
 ### 🌐 多语言支持
 
 > **Lite 版**覆盖 **50 种语言**（V6 通用字典：CJK、拉丁语系、希腊文；**不含**韩文、西里尔、阿拉伯、天城文、泰系）。
-> **Pro 版**在此之上增加专用分语种模型，共 **82 种语言/文字选项**。
-> 🧪 **满文（含满汉合璧档案）**：**Lite / Pro 均不支持**，请用独立仓库的 [CathayOCR 满文专版（测试版 v0.3.0）](https://github.com/zzhjim02/CathayOCR-ManChu)。
+> **Pro v1.4.1** 在此之上增加专用分语种模型与 VL1.8（109 种语言），并支持满文。
+> 🧪 **满文（含满汉合璧档案）**：**Pro v1.4.1 与满文专版均支持**。Pro 功能全面；满文专版保留核心功能，适合只需满文识别的用户。二者均支持 **V6 语言与满文混合识别**。
 
 **Lite / Pro 均支持（V6 通用字典，实测 18709 字）：**
 
@@ -249,7 +251,7 @@ CathayOCR 帮你全自动做完。你只需要告诉它哪几个 PDF 文件要�
 
 ```
 ┌─ CPU 渲染线程 ─┐     ┌─ OCR 引擎线程 ─┐
-│ PyMuPDF 预渲染   │ ──→ │ 6 引擎统一适配    │ ──→  ├─ 原文件名_result.txt
+│ PyMuPDF 预渲染   │ ──→ │ 8 引擎统一适配    │ ──→  ├─ 原文件名_result.txt
 │ 多页并行        │     │ 双实例并发       │       └─ 原文件名_layered.pdf
 │ 消除 I/O 瓶颈   │     │ GPU 永不等待     │            （图像+文本双层）
 └─────────────────┘     └─────────────────┘
@@ -285,7 +287,7 @@ CathayOCR 帮你全自动做完。你只需要告诉它哪几个 PDF 文件要�
 
 ## ⚙️ 引擎架构
 
-CathayOCR 通过 **`ENGINE_REGISTRY`** 统一管理 6 个 OCR 引擎。**所有引擎均输出 TXT + 双层 PDF**：
+Pro v1.4.1 通过 **`ENGINE_REGISTRY`** 统一管理 8 个 OCR 引擎；Lite v1.3.5 保留其原有 Vulkan 引擎。**所有引擎均输出 TXT + 双层 PDF**：
 
 ```mermaid
 graph TD
@@ -297,6 +299,8 @@ graph TD
 
     Engine --> NCNN[⭐ ncnn Vulkan<br/>TCP 持久连接<br/>任意品牌 GPU]
     Engine --> ONNX[PP-OCRv6 ONNX CUDA<br/>管道 JSON 协议<br/>NVIDIA 专属]
+    Engine --> VL[PPOCRVL1.8<br/>整页视觉语言模型<br/>最高精度]
+    Engine --> MAN[ManchuOCR<br/>满文专用<br/>支持 V6 混排]
     Engine --> EOCR[EasyOCR<br/>管道 JSON 协议<br/>拉丁语系备选]
     Engine --> CPU[ncnn CPU<br/>子进程单次调用]
     Engine --> V5[PP-OCRv5 Paddle CPU]
@@ -309,6 +313,8 @@ graph TD
 
     NCNN --> 输出
     ONNX --> 输出
+    VL --> 输出
+    MAN --> 输出
     EOCR --> 输出
     CPU --> 输出
     V5 --> 输出
@@ -321,6 +327,8 @@ graph TD
 |:-----|:-----------|
 | ⭐ **ncnn Vulkan** | **默认首选**。速度最快，任意品牌显卡都能加速，没显卡自动切 CPU。**多数语言精度最高**（不含韩文 / 西里尔 / 阿拉伯 / 天城文 / 泰系） |
 | **PP-OCRv6 ONNX CUDA** | 韩文 / 西里尔 / 阿拉伯文 / 天城文 / 泰文等 v6 通用字典**不覆盖**的文字（NVIDIA 显卡）—— 引擎会**自动回退官方 PP-OCRv5 分语种模型**。便携版自带 CUDA DLL，即插即用 |
+| **PPOCRVL1.8** | Pro v1.4.1 新增，最高精度、整页识别，支持 109 种语言；速度较慢，适合精度优先场景 |
+| **ManchuOCR** | Pro v1.4.1 与满文专版均支持满文，并可混合识别 V6 语言 |
 | **PP-OCRv5 (Paddle CPU)** | 非 NVIDIA（AMD / Intel / 纯 CPU）机器上承接上面这些 ⚠ 文字；内置 11 套官方分语种模型，也作其他引擎的备胎 |
 | **EasyOCR** | 拉丁语系**备选**（英 / 法 / 意 / 西等）。**韩 / 俄不再由它负责**（v1.3.0 起改用 PP-OCRv5 分语种模型） |
 
@@ -357,31 +365,35 @@ graph TD
 ## 🏛️ 安装包下载
 
 > 安装包内含 **完整 Python 3.10 + 全部依赖 + CUDA DLL + OCR 模型**，解压即用，无需任何安装步骤。
-> 🧪 满文专版（测试版）在独立仓库，[点这里下载](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0)；本页只提供 Lite / Pro 安装包。
+> 🧪 满文可选用 **Pro v1.4.1** 或 [满文专版（测试版）](https://github.com/zzhjim02/CathayOCR-ManChu/releases/tag/v0.3.0)：前者功能全面，后者保留核心功能，均支持 V6 语言与满文混合识别。
 
 ---
 
 ### 🚀 推荐下载
 
-> 📌 **两个版本，按需选择：**
+> 📌 **轻量版与专业版独立更新：**
 >
 > | | 版本 | 说明 |
 > |:--:|:--|:--|
-> | 🟢 | **v1.3.5 稳定版（最新）** | 多引擎、多语言修正、引擎恢复与完整性改进；**已通过长期验证，推荐使用** |
-> | ⚪ | **v1.2.4（旧版 · 稳定）** | 上一稳定版，仍可下载，求稳可继续使用 |
+> | 🟢 | **Lite 轻量版 v1.3.5（最新发行版）** | 保持 v1.3.5 稳定版不变；Pro 1.4.1 的新功能不适用于 Lite |
+> | 🔵 | **Pro 专业版 v1.4.1** | 取代 Pro v1.3.5，新增 VL1.8 与满文识别等专业功能 |
+> | ⚪ | **v1.2.4（旧版 · 稳定）** | 上一稳定版，仍可下载 |
 
 ---
 
-#### 🟢 v1.3.5 稳定版（最新，推荐）
-
-> 📌 **v1.3.5 更新**：在 v1.2.4 基础上引入多引擎架构（PP-OCRv6 ONNX CUDA / PP-OCRv5 / PP-OCRv3 / EasyOCR / ncnn CPU 等）、多语言路由修正（西里尔、韩、阿、天城、泰等）、引擎恢复三级策略与「丢页闸门」完整性保护，并修复大量稳定性问题。**本版已通过长期验证，推荐使用**；如遇问题欢迎反馈。
+#### 🟢 Lite 轻量版 v1.3.5（最新发行版，推荐）
 
 | 版本 | 大小 | 下载 |
 |:--|:--|:--|
-| **① Lite 轻量版** | ~650 MB（.zip） | [⬇️ GitHub Releases](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.3.5) · [📦 百度网盘](https://pan.baidu.com/s/13NbKzXrBq1ooR5rc2M-0uQ?pwd=2026)（密码 2026） |
-| **② Pro 专业版** | ~5.0 GB（.7z） | [📦 百度网盘](https://pan.baidu.com/s/1gKLBJKiro8dMKuRJHrqVjg?pwd=2026)（密码 2026） |
+| **Lite 轻量版 v1.3.5** | ~650 MB（.zip） | [⬇️ GitHub Releases](https://github.com/zzhjim02/CathayOCR/releases/tag/v1.3.5) · [📦 百度网盘](https://pan.baidu.com/s/13NbKzXrBq1ooR5rc2M-0uQ?pwd=2026)（密码 2026） |
 
-> 💡 Lite 轻量版同时上传到 GitHub Releases；Pro 专业版体积较大（~5 GB .7z），仅通过网盘分发。
+#### 🔵 Pro 专业版 v1.4.1（取代 Pro v1.3.5）
+
+| 版本 | 大小 | 下载 |
+|:--|:--|:--|
+| **Pro 专业版 v1.4.1** | 安装器 + 配套数据包 | |
+
+> 💡 最新发行版链接继续提供 **Lite v1.3.5**；Pro v1.4.1 独立分发。
 
 ---
 
